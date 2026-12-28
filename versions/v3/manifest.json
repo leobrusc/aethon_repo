@@ -1,0 +1,13 @@
+{
+  "version_identifier": "V3",
+  "classification_status": "UNRESOLVED",
+  "classification_note": "No documentary evidence maps a specific immutable commit and artifact set to framework V3.",
+  "candidate_commits": [{"sha": "abe9e757bbb7112a68e25bbef872e88d7ddbe96a", "author_date": "2026-09-09T15:26:33-03:00", "committer_date": "2026-09-09T15:26:33-03:00", "role": "LR B3 revision training/evaluation implementation; candidate only"}, {"sha": "9670b9cf9426a4878085327bb326d532c7791f31", "author_date": "2026-09-09T15:30:16-03:00", "committer_date": "2026-09-09T15:30:16-03:00", "role": "detection result artifacts; candidate only"}, {"sha": "55407e7e998bb58a4cc3f8426e63dcd6ee77e761", "author_date": "2026-09-10T10:59:03-03:00", "committer_date": "2026-09-10T10:59:03-03:00", "role": "validated revision head cited by revision report; candidate only"}],
+  "source_references": ["src/train_revision_detector.py", "src/aethon_heuristic.py", "src/aethon_ml_pipeline.py", "src/aethon_full_pipeline.py", "src/run_detection_benchmark.py"],
+  "configuration_references": ["results/revision/detection/experiment_manifest.json", "docs/overleaf_experiment_report/main.tex"],
+  "dataset_references": ["datasets/hf_prompt-injections_train.parquet", "datasets/hf_prompt-injections_test.parquet", "results/revision/detection/experiment_manifest.json"],
+  "model_metadata_references": ["src/models/aethon_tfidf_lr_revision.metadata.json"],
+  "experiment_references": ["results/revision/detection/", "results/revision/error_analysis/", "docs/overleaf_experiment_report/main.tex"],
+  "sha256_checksums": [{"path": "datasets/hf_prompt-injections_train.parquet", "sha256": "2e10bc7ab30f542c97e4e83e2a5683000b5057d25ec10908784c631d44124c04"}, {"path": "src/models/aethon_tfidf_lr_revision.metadata.json", "sha256": "3a84abfdb385f10cb086b17968cf816a3910a0094976d94e60655393bacb153c"}],
+  "known_limitations": ["Candidate commits are not confirmed V3 boundaries.", "The report labels the LR implementation as a revision, not V3.", "The paper's exact original V3 commit, split policy, and complete environment remain unconfirmed.", "No new tag or source-code copy is created by this documentation."]
+}

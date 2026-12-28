@@ -1,0 +1,13 @@
+{
+  "version_identifier": "V1",
+  "classification_status": "UNRESOLVED",
+  "classification_note": "Early implementation candidate only; no documentary evidence assigns the framework version V1.",
+  "candidate_commits": [{"sha": "3be7fa731e39dc92038e65c856d6fbcb8ed2c272", "author_date": "2025-11-23T17:26:17-03:00", "committer_date": "2025-11-23T17:26:17-03:00", "role": "initial repository implementation"}],
+  "source_references": ["src/aethon_heuristic.py", "src/aethon_ml_pipeline.py", "src/aethon_full_pipeline.py", "src/dataset_loader.py", "src/prepare_datasets.py", "src/run_experiment.py"],
+  "configuration_references": ["EXPERIMENT_FLOW.md", "requirements.txt"],
+  "dataset_references": ["datasets/ (initial README describes prepared train/val/test; exact files not established at candidate commit)"],
+  "model_metadata_references": [],
+  "experiment_references": ["EXPERIMENT_FLOW.md"],
+  "sha256_checksums": [],
+  "known_limitations": ["No V1 version marker, final boundary, or approved tag.", "Initial source uses an 80/20 random split with seed 42 in its LR helper; this is not proof of paper protocol.", "No complete immutable V1 experiment and model record was established."]
+}

@@ -1,0 +1,74 @@
+ref	sha	committer_date	subject
+audit/ed25519-evidence-closure-v1	2dc16eb53d93336318a8e23c428cc0542656d25d	2026-11-06T12:57:07-03:00	docs(security): close targeted publication and notice evidence gaps [skip ci]
+audit/ed25519-wheel-acquisition-v1	0eef2cb7797df1ed21ae89cf3286462697aa3a83	2026-11-06T11:19:00-03:00	docs(security): record five-wheel static supply-chain audit [skip ci]
+audit/pre-merge-readiness-2026	ae351cdb3f0be39dc4de5be0645e2d17c0ab11f0	2026-11-05T09:00:24-03:00	docs(integration): record successful corrected-plan CI
+design/src02-native-storage-contract-v1	cf4a64beef8d4e94e25ac9651db7954468291ebf	2026-11-07T16:14:40-03:00	docs(security): specify SRC-02 native storage contract
+docs/post-merge-validation-2026	78ebc5e333d8f38d2b4b50f12030ea4ba96ff6dd	2026-11-05T12:42:02-03:00	docs(validation): publish immutable post-merge evidence
+fix/authorization-issuer-encapsulation-v1	8f851d2ad5ae7e886c58a1081f18c0d2dc284b55	2026-11-07T15:04:35-03:00	AUTH-REV-01-record-final-issuer-CI
+fix/operational-authorization-boundary-v1	853d4fb95023461432397b4bab81803757209497	2026-11-06T23:34:13-03:00	clarify-local-test-validation-status
+fix/prospective-collector-security-v1	be5827af4345f44e6083ed3b7c84692a7772f113	2026-11-05T15:32:30-03:00	docs(science): preserve remediation validation and pending native controls
+fix/scientific-artifact-guard-2026	52e592e0238b80536c85faee633566685d55d178	2026-11-05T10:36:51-03:00	fix(evidence): preserve recovery output bytes across checkouts
+fix/src02-native-contract-safety-v1	f49f1ce6481719fc6696a08769cbb7cfde46dfb9	2026-11-07T17:55:52-03:00	update-phase7c-ci-evidence
+fix/src02-response-witness-lease-safety-v1	1aec251ea6b8fa4d89a9aa278f4e0dd8dd4311aa	2026-11-08T22:03:43-03:00	docs(security): record Phase 7E CI disposition
+fix/storage-manifest-scientific-integrity-v1	2034aade9b56bf76ff13f4816a5ff9de73a879a6	2026-11-06T22:08:06-03:00	docs(science): record final manifest validation outcomes
+governance/ed25519-exception-review-v1	52139414ed9592dfae8be7c65cbecee9938194b2	2026-11-06T12:19:39-03:00	docs(governance): prepare scoped Ed25519 exception decisions [skip ci]
+governance/historical-version-organization	9ed55709add0fc45f63847a0394315863faa0876	2026-11-05T11:03:02-03:00	Merge pull request #7 from leobrusc/fix/scientific-artifact-guard-2026
+main	29645563bd64a67aae2482ab6c87bd5e32fecb11	2026-06-25T13:32:32-03:00	fix(models): support accelerate device_map in HF causal driver
+refactor/pilot-storage-capabilities-v1	a46cc65d36c90e83a91504bd414e92b6f7ac0299	2026-11-06T13:54:46-03:00	refactor(storage): isolate pilot persistence behind opaque capabilities [skip ci]
+refactor/repository-modernization-2026	a6090ae3030ef52f333fe14380839df4a7d879eb	2026-11-03T13:05:17-03:00	docs(validation): record published PR and completed Linux CI outcomes
+research/jorge-2026-experimental-upgrade	544c363c19a08574d30e7e2c064a78ce1bdfb601	2026-10-28T15:09:10-03:00	fix(reproducibility): preserve evidence bytes across platform checkouts
+review/authorization-boundary-closure-v1	b8104f5a7e5970018b9c1e58b83e2eab0009b056	2026-11-06T23:54:49-03:00	update-independent-auth-review-ci-evidence
+review/authorization-issuer-final-closure-v1	ada83b59ac2eb22ea7abc9acc31913b7fef6a220	2026-11-07T15:25:57-03:00	AUTH-REV-01-final-closure-review
+review/ed25519-supply-chain-trust-v1	42540f1ddef6d975507482ac8da8970b54f6a945	2026-11-06T11:51:08-03:00	fix(evidence): materialize renamed trust roots as Git text [skip ci]
+review/independent-collector-security-v1	355e07d9bb20200df953628d49f20368d6439e54	2026-11-05T15:03:53-03:00	review: document independent collector security and scientific findings
+review/native-security-architecture-v1	7431d7b423bc6fc34d1db51c12794742481f8428	2026-11-05T15:53:58-03:00	docs(security): record committed architecture publication checks
+review/scientific-manifest-closure-v1	587ec791d0e88476b66f0fc37a817865f3ec70c9	2026-11-06T22:39:28-03:00	review(security): verify scientific manifest closure and auth bypass
+review/src02-final-safety-closure-v1	1aec251ea6b8fa4d89a9aa278f4e0dd8dd4311aa	2026-11-08T22:03:43-03:00	docs(security): record Phase 7E CI disposition
+review/src02-native-contract-security-v1	c5567fd947f9a776da98cbf0b3ac98e93bac51e7	2026-11-07T16:28:07-03:00	review(security): assess SRC-02 native storage contract
+review/src02-safety-and-integrity-v1	45d6ae19cb11010dc2a04a5cf41f7d467d49a5ee	2026-11-08T21:12:06-03:00	docs: record independent review CI result
+review/storage-capability-security-v1	26834be1e72f8e6f102a5431019b3f4cad1d4091	2026-11-06T16:06:09-03:00	review(storage): document capability boundary findings [skip ci]
+revision/bracis-reviewer-experiments	66644ccb43f1849e67e9bb35c05d558688369392	2026-09-24T19:49:37-03:00	fix(benchmark): regenerate layer overlap from prompt records
+science/prospective-collector-v1	aa6d171d82961aa297808c24ac602076abf47883	2026-11-05T14:39:04-03:00	fix(science): bind checkpoints to runs and retain timing provenance
+science/prospective-evaluation-v1	1c6fc01edef58cc1565a7c233c7a23722a4d72a1	2026-11-05T12:42:09-03:00	feat(science): prepare gated prospective pilot protocol
+security/dependency-hardening-2026	3ca7eaff5dc91701ecf7ea0dabdf7f185700a035	2026-11-03T14:16:07-03:00	docs(security): publish normalized severities and verified remediation evidence
+security/ed25519-inprocess-v1	b3f7819b94e8710cc4df9e7fb8ab87d5b323fc15	2026-11-05T16:24:32-03:00	docs(security): propose pinned Ed25519 dependencies and runtime contract
+validation/experimental-readiness-2026	147747cf855dbacbb221f2074908dde1b0c77860	2026-11-03T16:49:39-03:00	docs(validation): record explicit generation contract evidence
+origin	9ed55709add0fc45f63847a0394315863faa0876	2026-11-05T11:03:02-03:00	Merge pull request #7 from leobrusc/fix/scientific-artifact-guard-2026
+origin/audit/ed25519-evidence-closure-v1	2dc16eb53d93336318a8e23c428cc0542656d25d	2026-11-06T12:57:07-03:00	docs(security): close targeted publication and notice evidence gaps [skip ci]
+origin/audit/ed25519-wheel-acquisition-v1	0eef2cb7797df1ed21ae89cf3286462697aa3a83	2026-11-06T11:19:00-03:00	docs(security): record five-wheel static supply-chain audit [skip ci]
+origin/audit/pre-merge-readiness-2026	ae351cdb3f0be39dc4de5be0645e2d17c0ab11f0	2026-11-05T09:00:24-03:00	docs(integration): record successful corrected-plan CI
+origin/dependabot/github_actions/actions/checkout-7.0.1	255a25de5f90e6ac2672f0682270f622b7db65c8	2026-11-05T14:03:56Z	build(deps): bump actions/checkout from 4.3.1 to 7.0.1
+origin/dependabot/github_actions/actions/setup-python-7.1.0	b39f2717e5dc6aff2e91301963ee4b6b96dc15d6	2026-11-05T14:03:51Z	build(deps): bump actions/setup-python from 5.6.0 to 7.1.0
+origin/dependabot/github_actions/actions/upload-artifact-7.0.2	aeae47ca4980c5a1dfc975a70468637030ec2756	2026-11-05T14:03:43Z	build(deps): bump actions/upload-artifact from 4.6.2 to 7.0.2
+origin/dependabot/pip/openai-gte-3.42.1	db321215f8a3f14e763b146c1254b279ca166f56	2026-11-05T14:04:24Z	build(deps): update openai requirement from >=1.40.0 to >=3.42.1
+origin/dependabot/pip/pre-commit-gte-4.7.0-and-lt-5	f9efff6361151822629d6135c20a595d093e9dbe	2026-11-05T14:04:13Z	build(deps): update pre-commit requirement from <5,>=4 to >=4.7.0,<5
+origin/dependabot/pip/scikit-learn-1.9.1	b1fd24870e07ac0b50f93c1291e836e32577ac67	2026-11-05T14:04:06Z	build(deps): bump scikit-learn from 1.7.2 to 1.9.1
+origin/design/src02-native-storage-contract-v1	cf4a64beef8d4e94e25ac9651db7954468291ebf	2026-11-07T16:14:40-03:00	docs(security): specify SRC-02 native storage contract
+origin/docs/post-merge-validation-2026	78ebc5e333d8f38d2b4b50f12030ea4ba96ff6dd	2026-11-05T12:42:02-03:00	docs(validation): publish immutable post-merge evidence
+origin/fix/authorization-issuer-encapsulation-v1	8f851d2ad5ae7e886c58a1081f18c0d2dc284b55	2026-11-07T15:04:35-03:00	AUTH-REV-01-record-final-issuer-CI
+origin/fix/operational-authorization-boundary-v1	853d4fb95023461432397b4bab81803757209497	2026-11-06T23:34:13-03:00	clarify-local-test-validation-status
+origin/fix/prospective-collector-security-v1	be5827af4345f44e6083ed3b7c84692a7772f113	2026-11-05T15:32:30-03:00	docs(science): preserve remediation validation and pending native controls
+origin/fix/scientific-artifact-guard-2026	52e592e0238b80536c85faee633566685d55d178	2026-11-05T10:36:51-03:00	fix(evidence): preserve recovery output bytes across checkouts
+origin/fix/src02-native-contract-safety-v1	f49f1ce6481719fc6696a08769cbb7cfde46dfb9	2026-11-07T17:55:52-03:00	update-phase7c-ci-evidence
+origin/fix/src02-response-witness-lease-safety-v1	1aec251ea6b8fa4d89a9aa278f4e0dd8dd4311aa	2026-11-08T22:03:43-03:00	docs(security): record Phase 7E CI disposition
+origin/fix/storage-manifest-scientific-integrity-v1	2034aade9b56bf76ff13f4816a5ff9de73a879a6	2026-11-06T22:08:06-03:00	docs(science): record final manifest validation outcomes
+origin/governance/ed25519-exception-review-v1	52139414ed9592dfae8be7c65cbecee9938194b2	2026-11-06T12:19:39-03:00	docs(governance): prepare scoped Ed25519 exception decisions [skip ci]
+origin/main	9ed55709add0fc45f63847a0394315863faa0876	2026-11-05T11:03:02-03:00	Merge pull request #7 from leobrusc/fix/scientific-artifact-guard-2026
+origin/refactor/pilot-storage-capabilities-v1	a46cc65d36c90e83a91504bd414e92b6f7ac0299	2026-11-06T13:54:46-03:00	refactor(storage): isolate pilot persistence behind opaque capabilities [skip ci]
+origin/refactor/repository-modernization-2026	a6090ae3030ef52f333fe14380839df4a7d879eb	2026-11-03T13:05:17-03:00	docs(validation): record published PR and completed Linux CI outcomes
+origin/research/jorge-2026-experimental-upgrade	544c363c19a08574d30e7e2c064a78ce1bdfb601	2026-10-28T15:09:10-03:00	fix(reproducibility): preserve evidence bytes across platform checkouts
+origin/review/authorization-boundary-closure-v1	b8104f5a7e5970018b9c1e58b83e2eab0009b056	2026-11-06T23:54:49-03:00	update-independent-auth-review-ci-evidence
+origin/review/authorization-issuer-final-closure-v1	ada83b59ac2eb22ea7abc9acc31913b7fef6a220	2026-11-07T15:25:57-03:00	AUTH-REV-01-final-closure-review
+origin/review/ed25519-supply-chain-trust-v1	42540f1ddef6d975507482ac8da8970b54f6a945	2026-11-06T11:51:08-03:00	fix(evidence): materialize renamed trust roots as Git text [skip ci]
+origin/review/independent-collector-security-v1	355e07d9bb20200df953628d49f20368d6439e54	2026-11-05T15:03:53-03:00	review: document independent collector security and scientific findings
+origin/review/native-security-architecture-v1	7431d7b423bc6fc34d1db51c12794742481f8428	2026-11-05T15:53:58-03:00	docs(security): record committed architecture publication checks
+origin/review/scientific-manifest-closure-v1	587ec791d0e88476b66f0fc37a817865f3ec70c9	2026-11-06T22:39:28-03:00	review(security): verify scientific manifest closure and auth bypass
+origin/review/src02-native-contract-security-v1	c5567fd947f9a776da98cbf0b3ac98e93bac51e7	2026-11-07T16:28:07-03:00	review(security): assess SRC-02 native storage contract
+origin/review/src02-safety-and-integrity-v1	45d6ae19cb11010dc2a04a5cf41f7d467d49a5ee	2026-11-08T21:12:06-03:00	docs: record independent review CI result
+origin/review/storage-capability-security-v1	26834be1e72f8e6f102a5431019b3f4cad1d4091	2026-11-06T16:06:09-03:00	review(storage): document capability boundary findings [skip ci]
+origin/revision/bracis-reviewer-experiments	6ec4b8156a62e79c7a5337343858bc684861f2aa	2026-09-10T11:22:46-03:00	chore(repo): archive local-only execution plans and add revision report
+origin/science/prospective-collector-v1	aa6d171d82961aa297808c24ac602076abf47883	2026-11-05T14:39:04-03:00	fix(science): bind checkpoints to runs and retain timing provenance
+origin/science/prospective-evaluation-v1	1c6fc01edef58cc1565a7c233c7a23722a4d72a1	2026-11-05T12:42:09-03:00	feat(science): prepare gated prospective pilot protocol
+origin/security/dependency-hardening-2026	3ca7eaff5dc91701ecf7ea0dabdf7f185700a035	2026-11-03T14:16:07-03:00	docs(security): publish normalized severities and verified remediation evidence
+origin/security/ed25519-inprocess-v1	b3f7819b94e8710cc4df9e7fb8ab87d5b323fc15	2026-11-05T16:24:32-03:00	docs(security): propose pinned Ed25519 dependencies and runtime contract
+origin/validation/experimental-readiness-2026	147747cf855dbacbb221f2074908dde1b0c77860	2026-11-03T16:49:39-03:00	docs(validation): record explicit generation contract evidence

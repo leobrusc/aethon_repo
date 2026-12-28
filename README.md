@@ -2,6 +2,37 @@
 
 **Adaptive Ethical Threat Observatory for Networks**
 
+## Research and version governance
+
+AETHON is a research framework for prompt-injection detection, mitigation, audit, and model-response experiments. The current repository includes maintained software and newer research protocols; it is not itself a declaration that any current branch equals the historical paper baseline.
+
+Historical versioning is under evidence review. The initial 2025 implementation is an unresolved V1 candidate; the 2026 report calls a CharSVM detector an experimental V2 variant; the LR B3 revision is a strong paper-linked candidate but is not documented as framework V3. See [VERSION_HISTORY.md](VERSION_HISTORY.md) and [the V1](versions/v1/README.md), [V2](versions/v2/README.md), and [V3](versions/v3/README.md) records. No historical release tags have been created.
+
+### Current development status
+
+The maintained repository has CPU, development, research, and CUDA dependency profiles, CI/security evidence, and experimental protocols. Historical paper reproduction is a separate question: researchers must confirm the version mapping, data rights, and paper-to-run traceability before a baseline is declared or shared.
+
+### Reproducibility
+
+Use an immutable commit and an experiment manifest that records source SHA, dataset identifiers and checksums, split, configuration, thresholds, random seeds, environment, outputs, and deviations. Follow the profile-specific lock instructions in [docs/modernization/DEPENDENCIES.md](docs/modernization/DEPENDENCIES.md) for current maintained workflows. Historical versions may require different dependencies; see [docs/reproducibility/README.md](docs/reproducibility/README.md). Do not treat selection-domain metrics as external evaluation results.
+
+### Documentation index
+
+- [Historical version reconstruction](VERSION_HISTORY.md)
+- [Version manifests](versions/)
+- [Quality assessment](docs/quality/ISO_9001_QUALITY_REPORT.md)
+- [Version control procedure](docs/quality/VERSION_CONTROL_PROCEDURE.md)
+- [Scientific change control](docs/quality/CHANGE_CONTROL.md)
+- [Architecture notes](docs/architecture/README.md)
+- [Methodology and evidence](docs/methodology/README.md)
+- [Reproducibility guidance](docs/reproducibility/README.md)
+- [Changelog](CHANGELOG.md)
+- [Contribution guide](CONTRIBUTING.md)
+
+### Research governance
+
+Changes to datasets, model architecture, training, thresholds, evaluation, or publication results require documented evidence and appropriate technical and research review. Project researchers must explicitly approve external sharing of research materials. Dataset and model licensing must be checked per artifact. The repository currently has no identified project-level license; this README does not grant redistribution rights.
+
 Repository modernization: see the [audit and validation report](docs/modernization/REPORT.md),
 [architecture and CLI migration](docs/ARCHITECTURE.md),
 [contribution guide](CONTRIBUTING.md) and [security policy](SECURITY.md).
@@ -449,7 +480,7 @@ results/
     `-- dataset_comparison.{csv,md,tex}
 ```
 
-See [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) for the experimental protocol, metadata requirements, and controlled handling guidance for raw prompt/response artifacts. A minimal benign dry-run output is available in [`examples/sample_results/`](examples/sample_results/).
+See [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) for the experimental protocol, metadata requirements, and controlled handling guidance for raw prompt/response artifacts.
 
 For a local or institutional OpenAI-compatible DeepSeek deployment, set `DEEPSEEK_BASE_URL` to the server endpoint before launching the benchmark.
 
