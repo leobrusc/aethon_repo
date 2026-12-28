@@ -1,0 +1,3 @@
+sha	author_date	committer_date	author	subject	parents
+9ed55709add0fc45f63847a0394315863faa0876	2026-11-05T11:03:02-03:00	2026-11-05T11:03:02-03:00	Leonardo Bruscagini de Lima <46827223+leobrusc@users.noreply.github.com>	Merge pull request #7 from leobrusc/fix/scientific-artifact-guard-2026	29645563bd64a67aae2482ab6c87bd5e32fecb11 52e592e0238b80536c85faee633566685d55d178
+0fc714fe3b3da4919eefbe704416d3f354ea47a6	2026-10-28T14:19:04-03:00	2026-10-28T14:19:04-03:00	Leonardo Bruscagini <leonardo.bruscagini@gmail.com>	Merge remote-tracking branch 'origin/revision/bracis-reviewer-experiments' into research/jorge-2026-experimental-upgrade	66644ccb43f1849e67e9bb35c05d558688369392 6ec4b8156a62e79c7a5337343858bc684861f2aa

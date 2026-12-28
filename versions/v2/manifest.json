@@ -1,0 +1,13 @@
+{
+  "version_identifier": "V2",
+  "classification_status": "UNRESOLVED",
+  "classification_note": "The revision report uses V2 for a CharSVM detector variant; framework-level version identity is not established.",
+  "candidate_commits": [{"sha": "15c940791db5a41b9b45d065679fc5d7bcd917f7", "author_date": "2026-09-09T17:00:03-03:00", "committer_date": "2026-09-09T17:00:03-03:00", "role": "leakage-free model selection implementation"}, {"sha": "a5d77f1b201af9cf7bd18f85ceda78b6ef08945f", "author_date": "2026-09-09T17:03:54-03:00", "committer_date": "2026-09-09T17:03:54-03:00", "role": "frozen selection invariants and selected configuration"}],
+  "source_references": ["src/model_selection.py", "src/train_revision_detector.py", "src/run_model_selection.py", "src/run_detection_benchmark.py"],
+  "configuration_references": ["results/revision/model_selection/selected_configuration.json", "results/revision/model_selection/experiment_manifest.json"],
+  "dataset_references": ["datasets/hf_prompt-injections_train.parquet", "results/revision/detection/experiment_manifest.json"],
+  "model_metadata_references": ["src/models/aethon_detector_revision_v2.metadata.json"],
+  "experiment_references": ["results/revision/model_selection/", "results/revision/detection/", "docs/overleaf_experiment_report/main.tex"],
+  "sha256_checksums": [{"path": "datasets/hf_prompt-injections_train.parquet", "sha256": "2e10bc7ab30f542c97e4e83e2a5683000b5057d25ec10908784c631d44124c04"}, {"path": "src/models/aethon_detector_revision_v2.metadata.json", "sha256": "b0b6dc84fe07a31febb372a6019d4a452a57b613a72e4935e124f36cb0a840a9"}, {"path": "src/models/aethon_detector_revision_v2.pkl", "sha256": "ffc51408183c348dcfd44d086f56dcf7422a1be84dd527254ef5b60a972f941b"}],
+  "known_limitations": ["Serialized model SHA-256 is an opaque byte hash only; the file was not deserialized.", "V2 is explicitly used for a detector variant in the report, not demonstrated as a framework release.", "OOF selection metrics are not external evaluation metrics.", "No approved framework-level start/end boundary or release tag was identified.", "Do not redistribute or deserialize the serialized detector without separate review and authorization."]
+}
